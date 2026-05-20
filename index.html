@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tanuo.xe | Trading Terminal & Journal</title>
+    <style>
+        :root {
+            --bg-color: #080b10;
+            --surface-color: #121620;
+            --accent-color: #00e5ff;
+            --text-main: #ffffff;
+            --text-muted: #8a99ad;
+            --border-color: #1e2538;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--surface-color);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: var(--accent-color);
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .terminal-header {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        .terminal-header h1 {
+            font-size: 32px;
+            margin: 0;
+        }
+
+        /* Analysis Post Style */
+        .analysis-card {
+            background-color: var(--surface-color);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 40px;
+        }
+
+        .post-meta {
+            color: var(--accent-color);
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .analysis-card h2 {
+            margin: 0 0 15px 0;
+            font-size: 24px;
+        }
+
+        .analysis-text {
+            color: #d1d5db;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        /* Media Container Styles */
+        .media-box {
+            margin-top: 20px;
+            border-radius: 6px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            background: #000;
+        }
+
+        .media-box img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+        }
+
+        .video-wrapper iframe, .video-wrapper video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .audio-box {
+            background: #1a202c;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        audio {
+            width: 100%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">TANUO.XE // TERMINAL</div>
+        <nav>
+            <a href="#" style="color: var(--accent-color);">Journal</a>
+            <a href="#">Setup</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="terminal-header">
+            <h1>Core Market Breakdown</h1>
+        </div>
+
+        <!-- POST 1: TEXT + PHOTO (CHART) ANALYSIS -->
+        <div class="analysis-card">
+            <div class="post-meta">📊 Chart Analysis</div>
+            <h2>XAUUSD Daily Liquidity Sweep & Order Block</h2>
+            <div class="analysis-text">
+                Aaj market ne Asia Session ke high ko sweep kiya aur ek strong <strong>Market Structure Shift (MSS)</strong> dikhaya. 
+                Neeche 15m timeframe par ek valid 50% Equilibrium Order Block mark kiya hai. Jab tak price is zone ko hold karega, hum bearish continuation expect karenge. Agla target sell-side liquidity hai.
+            </div>
+            <!-- Photo Upload Box -->
+            <div class="media-box">
+                <!-- Yahan apni TradingView image ka link ya GitHub par upload ki hui photo ka naam dalein -->
+                <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1000&q=80" alt="Trading Chart">
+            </div>
+        </div>
+
+        <!-- POST 2: TEXT + VIDEO RECORDING -->
+        <div class="analysis-card">
+            <div class="post-meta">🎥 Video Breakdown</div>
+            <h2>Weekly Institutional Logic & Trade Execution</h2>
+            <div class="analysis-text">
+                Is video recording mein maine complete top-down analysis explain kiya hai. Higher timeframe se lekar lower timeframe execution tak, risk management ko kaise scale karna hai, poori detail breakdown dekhein.
+            </div>
+            <!-- Video Upload Box -->
+            <div class="media-box">
+                <div class="video-wrapper">
+                    <!-- Aap apni video ko YouTube par "Unlisted" upload karke uska embed link yahan daal sakte hain -->
+                    <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- POST 3: TEXT + AUDIO RECORDING -->
+        <div class="analysis-card">
+            <div class="post-meta">🎙️ Audio Podcast / Note</div>
+            <h2>Trading Psychology: Market Noise Se Kaise Bachein?</h2>
+            <div class="analysis-text">
+                Jab market consolidation zone mein hota hai, toh over-trading se kaise bachein? Is 5 minute ki audio note ko sunein aur apni daily trading plan ko discipline ke saath follow karein.
+            </div>
+            <!-- Audio Upload Box -->
+            <div class="audio-box">
+                <!-- Apni audio file ka link yahan dalein -->
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Tanuoex Terminal. Powered by Institutional Core Logic.
+    </footer>
+
+</body>
+</html>
